@@ -1,36 +1,39 @@
 # Lab Reflection: Unit 8 Lab 1 - Git Version Control + Debugging (BuggyProgram)
 
 ## Student Name
-Enter your name here.
+Noah Tingler
 
 ## GitHub Repository URL
-Paste your GitHub repository URL here.
+https://github.com/noahmtingler/cmsc115-unit8lab1
 
 ---
 
 # Commit 1: Initial Commit
 
 ## What did you include in this commit?
+- I included the original BuggyProgram.java file, all three JUnit test classes, the README.md file, reflection.md, pom.xml, and the .gitignore file.
 -
 
 ## What was the purpose of this commit?
--
+
+- The purpose of this commit was to establish a baseline of the original project before making any changes. This allows me to reference the original code and track individual changes throughout the debugging process.
+
 
 ---
 
 # Commit 2: Task 1 (getGrade)
 
 ## Which tests in Task1Test were failing before your fix?
--
+- Both testGrades() and testEdges() were failing before I corrected the method.
 
 ## What was the issue in the code?
--
+- The return values for "Exceeds" and "Meets" were reversed. Additionally, the conditional statements used greater-than operators instead of greater-than-or-equal-to operators, causing boundary scores of 90 and 80 to be classified incorrectly.
 
 ## What change did you make to fix it?
--
+- I corrected the return values and changed both comparison operators from > to >=. This ensured that scores of 90 and above returned "Exceeds," scores between 80 and 89 returned "Meets," and scores below 80 returned "Does Not Meet."
 
 ## How did the tests help guide your fix?
--
+- The JUnit tests allowed me to compare the expected results against the actual results returned by the method. The boundary tests helped me identify the incorrect comparison operators. After making my corrections, I ran Task1Test again and verified that both tests passed.
 
 ---
 
