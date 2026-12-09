@@ -40,16 +40,17 @@ https://github.com/noahmtingler/cmsc115-unit8lab1
 # Commit 3: Task 2 (sumEvenNumbers)
 
 ## Which tests in Task2Test were failing before your fix?
--
+- All three tests were failing: testEmpty(), testOddNumbers(), and testSumEvenNumbers().
 
 ## What was the issue in the code?
--
+-The sum variable was initialized to 1 instead of 0. Additionally, the loop used <= instead of <, causing an ArrayIndexOutOfBoundsException when attempting to access an invalid array index.
+
 
 ## What change did you make to fix it?
--
+-I changed the initial value of sum from 1 to 0 and changed the loop condition from i <= values.length to i < values.length. This prevented the loop from accessing an invalid index and ensured the correct sum was calculated.
 
 ## How did the tests help guide your fix?
--
+-The JUnit tests identified the array indexing issue by displaying an ArrayIndexOutOfBoundsException. After correcting the loop condition and the initial sum value, I ran Task2Test again and verified that all three tests passed.
 
 ---
 
