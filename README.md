@@ -74,26 +74,29 @@ https://github.com/noahmtingler/cmsc115-unit8lab1
 # Overall Reflection
 
 ## Which task was the easiest to fix? Why?
--
+- Task 1 was the easiest to fix because the issue was related to incorrect conditional statements and comparison operators. Once I identified the expected grading boundaries, the corrections were straightforward.
+
 
 ## Which task was the most difficult? Why?
--
+- Task 2 was the most difficult because it contained two separate issues. I had to correct both the array indexing condition and the initial value of the sum variable to ensure the method returned the correct results.
 
 ## How did Git help you track your progress through the debugging process?
--
+- Git allowed me to track each correction individually through separate commits. I was able to review the changes made to each method and maintain a history of my progress throughout the assignment.
 
 ## Why is it important to make small, frequent commits when debugging code?
--
+- Making small, frequent commits makes it easier to identify which changes corrected a specific issue. It also allows developers to revert individual changes if a correction introduces another problem.
+
 
 ## What did you learn about using JUnit tests to guide debugging?
--
+- I learned that JUnit tests are useful for identifying specific problems within individual methods. Comparing expected and actual results helped me understand why the code was failing and verify that my corrections resolved the issues without affecting other functionality.
+
 
 ---
 
 # Commit 5: Final Reflection
 
 ## What did you complete or update before making this final commit?
--
+- I completed my overall reflection, documented the debugging process, and verified that all eight JUnit tests passed across the three tasks.
 
 ## Why is it useful to document your work after completing a programming task?
--
+- Documenting completed work provides a record of the problems encountered, the corrections made, and the reasoning behind those corrections. This makes it easier for other developers to understand the changes and maintain the program in the future.
