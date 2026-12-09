@@ -57,16 +57,17 @@ https://github.com/noahmtingler/cmsc115-unit8lab1
 # Commit 4: Task 3 (sumRange)
 
 ## Which tests in Task3Test were failing before your fix?
--
+- The testSumRangeReverseOrder() test was failing. The other two tests passed.
 
 ## What was the issue in the code?
--
+- The loop assumed that the starting value was always less than or equal to the ending value. When the values were provided in reverse order, the loop did not execute and returned 0 instead of the expected sum.
 
 ## What change did you make to fix it?
--
+- I added an if statement that checks whether start is greater than end. If it is, I use a temporary variable to swap the two values before executing the loop.
+
 
 ## How did the tests help guide your fix?
--
+- The JUnit tests helped me identify that the method did not correctly handle values provided in reverse order. After adding the conditional statement, I ran Task3Test again and verified that all three tests passed.
 
 ---
 
